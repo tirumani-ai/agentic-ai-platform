@@ -21,7 +21,7 @@ from langchain.chat_models import init_chat_model
 load_dotenv()  # langgraph dev loads ../../.env (see langgraph.json)
 
 MODEL = os.getenv("FOODIEDESK_MODEL", "openai:gpt-6.1-sol")
-model = init_chat_model(MODEL, temperature=0)
+model = init_chat_model(MODEL)
 
 # %% [data]
 # The same orders as the Help Desk.
