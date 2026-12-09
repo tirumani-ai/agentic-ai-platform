@@ -22,7 +22,7 @@ load_dotenv()  # langgraph dev loads ../../.env (see langgraph.json)
 
 # One model for the whole graph. Swap the string to use another provider.
 MODEL = os.getenv("FOODIEDESK_MODEL", "openai:gpt-6.1-sol")
-model = init_chat_model(MODEL, temperature=0)
+model = init_chat_model(MODEL)
 
 # %% [data]
 # A tiny stand-in for FoodieDesk's order database.
